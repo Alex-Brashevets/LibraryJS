@@ -1,0 +1,141 @@
+
+body[data-theme="light"] {
+  background: #f8f9fa;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .header {
+  border-bottom-color: #e1e8ed;
+}
+
+body[data-theme="light"] .theme-toggle {
+  border-color: #2c3e50;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .nav-btn {
+  border-color: #2c3e50;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .nav-btn.active {
+  background: #2c3e50;
+  color: #ffffff;
+}
+
+body[data-theme="light"] .search-input {
+  background: #ffffff;
+  border-color: #d1d8dd;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .search-input:focus {
+  border-color: #2c3e50;
+}
+
+body[data-theme="light"] .search-btn {
+  background: #2c3e50;
+  border-color: #2c3e50;
+  color: #ffffff;
+}
+
+body[data-theme="light"] .author-filter {
+  background: #ffffff;
+  border-color: #d1d8dd;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .book-card {
+  background: #ffffff;
+  border-color: #e1e8ed;
+}
+
+body[data-theme="light"] .favorite-btn {
+  background: transparent;
+  border-color: #2c3e50;
+  color: #2c3e50;
+}
+
+body[data-theme="light"] .favorite-btn.active {
+  background: #27ae60;
+  border-color: #27ae60;
+  color: #ffffff;
+}
+
+body[data-theme="light"] .favorite-btn:hover:not(.remove):not(.active) {
+  background: #2c3e50;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] {
+  background: #1a1a1a;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .header {
+  border-bottom-color: #333333;
+}
+
+body[data-theme="dark"] .theme-toggle {
+  border-color: #e4e4e7;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .nav-btn {
+  border-color: #e4e4e7;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .nav-btn.active {
+  background: #e4e4e7;
+  color: #1a1a1a;
+}
+
+body[data-theme="dark"] .search-input {
+  background: #2a2a2a;
+  border-color: #444444;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .search-input:focus {
+  border-color: #e4e4e7;
+}
+
+body[data-theme="dark"] .search-btn {
+  background: #e4e4e7;
+  border-color: #e4e4e7;
+  color: #1a1a1a;
+}
+
+body[data-theme="dark"] .author-filter {
+  background: #2a2a2a;
+  border-color: #444444;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .book-card {
+  background: #2a2a2a;
+  border-color: #333333;
+}
+
+body[data-theme="dark"] .no-cover {
+  background: #3a3a3a;
+  color: #888888;
+}
+
+body[data-theme="dark"] .favorite-btn {
+  background: transparent;
+  border-color: #e4e4e7;
+  color: #e4e4e7;
+}
+
+body[data-theme="dark"] .favorite-btn.active {
+  background: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .favorite-btn:hover:not(.remove):not(.active) {
+  background: #e4e4e7;
+  color: #1a1a1a;
+}

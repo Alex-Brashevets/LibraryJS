@@ -1,0 +1,18 @@
+{
+  "name": "book-search-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vanilla JavaScript book search application using Open Library API",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["books", "search", "open-library", "vanilla-js"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

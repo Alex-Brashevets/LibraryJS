@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Search - Open Library</title>
+    <link rel="stylesheet" href="./src/styles/main.css">
+    <link rel="stylesheet" href="./src/styles/themes.css">
+    <link rel="stylesheet" href="./src/styles/responsive.css">
+</head>
+<body data-theme="light">
+    <div class="app-container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="app-title">Book Search</h1>
+                <div class="header-controls">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" data-testid="theme-toggle-btn">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <nav class="navigation">
+            <button id="nav-search" class="nav-btn active" data-testid="nav-search-btn">Search</button>
+            <button id="nav-favorites" class="nav-btn" data-testid="nav-favorites-btn">
+                Favorites
+                <span id="favorites-count" class="badge" data-testid="favorites-count">0</span>
+            </button>
+        </nav>
+        <section id="search-section" class="section active">
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        class="search-input" 
+                        placeholder="Search by title, author, or keyword..."
+                        data-testid="search-input"
+                    >
+                    <button id="search-btn" class="search-btn" data-testid="search-btn">
+                        <span>Search</span>
+                    </button>
+                </div>
+                <div class="filter-container">
+                    <label for="author-filter" class="filter-label">Filter by author:</label>
+                    <select id="author-filter" class="author-filter" data-testid="author-filter">
+                        <option value="">All Authors</option>
+                    </select>
+                </div>
+            </div>
+            <div id="status-message" class="status-message" data-testid="status-message"></div>
+            <div id="results-grid" class="results-grid" data-testid="results-grid"></div>
+        </section>
+        <section id="favorites-section" class="section">
+            <div class="favorites-header">
+                <h2>Your Favorite Books</h2>
+                <button id="clear-favorites" class="clear-btn" data-testid="clear-favorites-btn">Clear All</button>
+            </div>
+            <div id="favorites-message" class="status-message" data-testid="favorites-message"></div>
+            <div id="favorites-grid" class="results-grid" data-testid="favorites-grid"></div>
+        </section>
+    </div>
+
+    <script type="module" src="./src/js/main.js"></script>
+</body>
+</html> 
